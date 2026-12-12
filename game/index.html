@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERFALL — Ashes of the Hollow Spire</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark"></span>EMBERFALL</div>
+    <div class="stat hp-stat" title="Health">
+      <span class="stat-ico heart"></span><span id="hp-text">72 / 72</span>
+      <span class="hp-bar"><span id="hp-fill"></span></span>
+    </div>
+    <div class="stat" title="Gold"><span class="stat-ico coin"></span><span id="gold-text">99</span></div>
+    <div class="stat" title="Floor"><span class="stat-ico spire"></span><span id="floor-text">Floor 1</span></div>
+    <div id="relics" title="Relics"></div>
+    <div id="potions" title="Potions — click to drink"></div>
+    <div class="top-spacer"></div>
+    <button id="deck-btn" class="top-btn" title="View your deck (D)">Deck <b id="deck-count">10</b></button>
+    <button id="map-btn" class="top-btn" title="View the spire map (M)">Map</button>
+    <button id="help-btn" class="top-btn" title="How to play (H)">?</button>
+  </header>
+
+  <main id="stage"></main>
+
+  <footer id="combat-bar" class="hidden">
+    <div class="pile" id="draw-pile" title="Draw pile">
+      <div class="pile-cards"></div><span class="pile-count" id="draw-count">0</span><span class="pile-label">Draw</span>
+    </div>
+    <div id="energy-orb" title="Energy">
+      <span id="energy-text">3/3</span><span class="energy-label">ENERGY</span>
+    </div>
+    <div id="hand"></div>
+    <div class="pile" id="discard-pile" title="Discard pile">
+      <div class="pile-cards discard"></div><span class="pile-count" id="discard-count">0</span><span class="pile-label">Discard</span>
+    </div>
+    <div class="pile small" id="exhaust-pile" title="Exhausted cards (gone this combat)">
+      <div class="pile-cards exhaust"></div><span class="pile-count" id="exhaust-count">0</span><span class="pile-label">Exhaust</span>
+    </div>
+    <button id="end-turn">End Turn<span class="key-hint">E</span></button>
+  </footer>
+
+  <div id="overlay" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
